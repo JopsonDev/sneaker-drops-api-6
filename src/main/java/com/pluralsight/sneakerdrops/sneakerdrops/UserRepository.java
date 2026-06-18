@@ -1,4 +1,4 @@
-package com.pluralsight.gamelibrary.security;
+package com.pluralsight.sneakerdrops.sneakerdrops;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 

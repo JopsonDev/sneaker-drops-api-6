@@ -1,4 +1,4 @@
-package com.pluralsight.sneakerdrops.sneakerdrop;
+package com.pluralsight.sneakerdrops.sneakerdrops;
 
 
 import com.pluralsight.sneakerdrops.sneakerdrop.data.BrandRepository;
@@ -14,8 +14,7 @@ import org.mockito.junit.jupiter.MockitoExtension;
 
 import java.util.Optional;
 
-import static org.hamcrest.Matchers.any;
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.mockito.Mockito.when;
 
 

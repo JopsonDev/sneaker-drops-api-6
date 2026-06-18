@@ -1,4 +1,4 @@
-package com.pluralsight.sneakerdrops.sneakerdrop.models;
+package com.pluralsight.sneakerdrops.sneakerdrops.models;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

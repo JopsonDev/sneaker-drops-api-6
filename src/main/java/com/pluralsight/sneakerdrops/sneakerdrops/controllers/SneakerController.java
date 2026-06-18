@@ -1,10 +1,11 @@
-package com.pluralsight.sneakerdrops.sneakerdrop.controllers;
+package com.pluralsight.sneakerdrops.sneakerdrops.controllers;
 
 
-import com.pluralsight.sneakerdrops.sneakerdrop.models.Sneaker;
-import com.pluralsight.sneakerdrops.sneakerdrop.service.SneakerService;
+import com.pluralsight.sneakerdrops.sneakerdrops.models.Sneaker;
+import com.pluralsight.sneakerdrops.sneakerdrops.service.SneakerService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.server.ResponseStatusException;
 
@@ -23,6 +24,7 @@ public class SneakerController {
     }
 
     @GetMapping
+    @PreAuthorize("permitAll()")
     public List<Sneaker> getAll(@RequestParam(required = false) Integer year,
                              @RequestParam(required = false) String model,
                                 @RequestParam(required = false) String brand,
@@ -47,12 +49,14 @@ public class SneakerController {
     }
 
     @PostMapping
+    @PreAuthorize("isAuthenticated()")
     public ResponseEntity<Sneaker> createSneaker(@RequestBody Sneaker sneaker){
         Sneaker saveSneaker = sneakerService.createSneaker(sneaker);
         return ResponseEntity.status(HttpStatus.CREATED).body(saveSneaker);
     }
 
     @PutMapping("/{id}")
+    @PreAuthorize("isAuthenticated()")
     public Sneaker updateSneaker(@PathVariable long id, @RequestBody Sneaker sneaker){
         Sneaker updatedSneaker = sneakerService.updateSneaker(id, sneaker);
         if(updatedSneaker == null){
@@ -62,6 +66,7 @@ public class SneakerController {
     }
 
     @DeleteMapping("/{id}")
+    @PreAuthorize("hasRole('ADMIN')")
     public ResponseEntity<Void> delete(@PathVariable long id){
         if(sneakerService.byId(id) == null){
             throw new ResponseStatusException(HttpStatus.NOT_FOUND, "No sneaker with id: " + id);

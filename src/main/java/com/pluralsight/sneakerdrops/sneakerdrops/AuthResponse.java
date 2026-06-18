@@ -1,4 +1,4 @@
-package com.pluralsight.gamelibrary.security;
+package com.pluralsight.sneakerdrops.sneakerdrops;
 
 // What we send back: the signed JWT to use on later requests.
 public class AuthResponse {

@@ -1,4 +1,4 @@
-package com.pluralsight.sneakerdrops.sneakerdrop;
+package com.pluralsight.sneakerdrops.sneakerdrops;
 
 import com.pluralsight.sneakerdrops.sneakerdrop.data.SneakerRepository;
 import com.pluralsight.sneakerdrops.sneakerdrop.models.Brand;
@@ -7,8 +7,6 @@ import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.data.jpa.test.autoconfigure.DataJpaTest;
 import org.springframework.boot.jpa.test.autoconfigure.TestEntityManager;
-
-import static org.junit.jupiter.api.Assertions.assertEquals;
 
 @DataJpaTest
 public class SneakerRepositoryTest {

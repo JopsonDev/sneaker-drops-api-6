@@ -1,6 +1,6 @@
-package com.pluralsight.sneakerdrops.sneakerdrop.data;
+package com.pluralsight.sneakerdrops.sneakerdrops.data;
 
-import com.pluralsight.sneakerdrops.sneakerdrop.models.Brand;
+import com.pluralsight.sneakerdrops.sneakerdrops.models.Brand;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 

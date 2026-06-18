@@ -1,9 +1,9 @@
-package com.pluralsight.sneakerdrops.sneakerdrop.service;
+package com.pluralsight.sneakerdrops.sneakerdrops.service;
 
-import com.pluralsight.sneakerdrops.sneakerdrop.data.BrandRepository;
-import com.pluralsight.sneakerdrops.sneakerdrop.data.SneakerRepository;
-import com.pluralsight.sneakerdrops.sneakerdrop.models.Brand;
-import com.pluralsight.sneakerdrops.sneakerdrop.models.Sneaker;
+import com.pluralsight.sneakerdrops.sneakerdrops.data.BrandRepository;
+import com.pluralsight.sneakerdrops.sneakerdrops.data.SneakerRepository;
+import com.pluralsight.sneakerdrops.sneakerdrops.models.Brand;
+import com.pluralsight.sneakerdrops.sneakerdrops.models.Sneaker;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 

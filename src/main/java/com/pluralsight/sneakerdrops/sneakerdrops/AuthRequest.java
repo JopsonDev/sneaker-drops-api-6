@@ -1,4 +1,4 @@
-package com.pluralsight.gamelibrary.security;
+package com.pluralsight.sneakerdrops.sneakerdrops;
 
 // What the client sends to /register and /login.
 public class AuthRequest {
